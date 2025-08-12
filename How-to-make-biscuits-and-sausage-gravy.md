@@ -15,8 +15,9 @@
 2. Once sausage is cooked, push it to one side of the pan
     - Tilt pan to separate grease from sausage
 3. Add a couple of tablespoons of flour to the grease
+    - Add a little at a time, and STIR THE WHOLE TIME while you're adding it or you'll just get burnt / lumpy flour
     - If there is not enough grease or you just feel like being a crazy son of a bitch, add butter to the grease
-4. Mix grease and flour and cook a low-med heat to create a Roux
+4. Mix grease and flour and cook at low-med heat til slightly browner in color (this is called a "roux" and it's very cash money)
 5. Mix Roux and cooked sausage
 6. Add milk to desired gravy amount
 7. Add pepper, onion, and garlic powder to taste
@@ -26,4 +27,4 @@
 10. Make some biscuits or something
 
 ### Conclusion
-Serve halved biscuits covered in sausage gravy.
+Serve halved biscuits covered in sausage gravy. Pass judgement on anyone who doesn't clean their plate.
